@@ -10,6 +10,6 @@ public class App {
     }
 
     public static void main(String[] args) {
-        System.out.println(suma(5));
+        System.out.println(suma(12));
     }
 }
